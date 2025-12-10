@@ -1,20 +1,27 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Layout from "./components/Layout";
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
+import Home from './pages/Home';
+import PostPage from './pages/PostPage';
+import Publish from './pages/Publish';
+import Login from './pages/Login';
+import Register from './pages/Register';
+import Profile from './pages/Profile';
 
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import Users from "./pages/Users";
-
-export default function App() {
+function App() {
   return (
-    <BrowserRouter>
+    <Router>
       <Layout>
         <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/posts/:id" element={<PostPage />} />
+          <Route path="/publish" element={<Publish />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/users" element={<Users />} />
+          <Route path="/profile" element={<Profile />} />
         </Routes>
       </Layout>
-    </BrowserRouter>
+    </Router>
   );
 }
+
+export default App;
