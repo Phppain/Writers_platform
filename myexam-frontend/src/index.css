@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  background: #0d0d0d;
+  color: #ededed;
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans KR",
+    "Apple SD Gothic Neo", sans-serif;
+}
+
+a {
+  color: #4c9eff;
+  text-decoration: none;
+}
+
+.ant-card {
+  background: #1a1a1a !important;
+  border: 1px solid #262626 !important;
+}
+
+.ant-input,
+.ant-input-password {
+  background: #1a1a1a !important;
+  border-color: #333 !important;
+  color: #ededed !important;
+}
+
+.ant-btn {
+  transition: all 0.2s ease;
+}
+
+.ant-btn:hover {
+  opacity: 0.9;
+}
